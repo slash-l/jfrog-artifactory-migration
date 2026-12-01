@@ -1,0 +1,8 @@
+[distutils]
+index-servers =
+    artifactory-pypi
+
+[artifactory-pypi]
+repository = https://nexus-cit.sensetime.com/repository/slash-pypi-local/
+username = admin
+password = <token>

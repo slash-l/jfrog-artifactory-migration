@@ -1,0 +1,10 @@
+.harbor-migration.conf
+.harbor-migration.conf.tmp
+pass.md
+
+*.log
+logs/
+
+/nexus/config-file/.npmrc
+/nexus/config-file/pip.conf
+/nexus/config-file/settings.xml
