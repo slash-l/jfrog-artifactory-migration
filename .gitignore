@@ -8,3 +8,4 @@ logs/
 /nexus/config-file/.npmrc
 /nexus/config-file/pip.conf
 /nexus/config-file/settings.xml
+node_modules/
